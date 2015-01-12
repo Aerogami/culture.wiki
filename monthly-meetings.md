@@ -1,0 +1,1 @@
+To evaluate and discuss project progress, and plan for the next month. 
