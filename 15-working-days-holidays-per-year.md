@@ -1,1 +1,1 @@
-To refresh your brains.
+To cool off your brains.
