@@ -1,0 +1,1 @@
+To evaluate progress and set objectives for the week.
